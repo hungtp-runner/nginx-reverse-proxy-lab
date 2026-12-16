@@ -1,0 +1,10 @@
+local/
+.venv/
+__pycache__/
+*.py[cod]
+.env
+*.key
+*.pem
+*.crt
+*.csr
+*.log
